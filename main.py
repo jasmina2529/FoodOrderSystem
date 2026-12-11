@@ -75,6 +75,10 @@ def calculate_order_total():
     print(f"Order total: {total:.2f} KZT")
 
 
+def count_dishes():
+    print(f"Total dishes in menu: {len(dishes)}")
+
+
 def menu():
     while True:
         print("\n===== ONLINE FOOD ORDERING SYSTEM =====")
@@ -83,6 +87,7 @@ def menu():
         print("3. Search dish")
         print("4. Place order")
         print("5. Calculate order total")
+        print("6. Count dishes")
         print("0. Exit")
 
         choice = input("Choose option: ")
@@ -97,6 +102,8 @@ def menu():
             place_order()
         elif choice == "5":
             calculate_order_total()
+        elif choice == "6":
+            count_dishes()
         elif choice == "0":
             print("Program finished.")
             break
