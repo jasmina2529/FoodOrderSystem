@@ -35,14 +35,17 @@ def show_menu():
 
 
 def search_dish():
-    dish_id = input("Enter Dish ID: ")
+    keyword = input("Enter Dish ID or name: ").strip().lower()
+
+    found = False
 
     for dish in dishes:
-        if dish.dish_id == dish_id:
+        if dish.dish_id == keyword or keyword in dish.name.lower():
             print(dish.display())
-            return
+            found = True
 
-    print("Dish not found!")
+    if not found:
+        print("Dish not found!")
 
 
 def place_order():
