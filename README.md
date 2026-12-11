@@ -1,4 +1,4 @@
-Online Food Ordering System - Version 1
+Online Food Ordering System - Developer Version
 
 Тамақты онлайн тапсырыс беру жүйесі – Python тілінде жазылған консольдық бағдарлама.
 
