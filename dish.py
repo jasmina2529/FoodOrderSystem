@@ -10,5 +10,5 @@ class Dish:
             f"ID: {self.dish_id}, "
             f"Name: {self.name}, "
             f"Category: {self.category}, "
-            f"Price: {self.price} USD"
+            f"Price: {self.price} KZT"
         )
